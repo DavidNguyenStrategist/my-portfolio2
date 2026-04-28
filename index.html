@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dũng — Brand & Business Strategy Portfolio</title>
+  <meta name="description" content="Brand & business strategy portfolio: market entry, category strategy, launch strategy, commerce operating model and creative platform." />
+  <meta property="og:title" content="Dũng — Brand & Business Strategy Portfolio" />
+  <meta property="og:description" content="Strategy-led case studies across market entry, category launch, commerce growth and communication platform." />
+  <meta name="theme-color" content="#070908" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="grainCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark">DŨNG</span>
+      <span class="brand-line"></span>
+      <span class="brand-copy">Brand & Business<br/>Strategy</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#project-wall">Project Wall</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="mailto:tridung.24062000@gmail.com">Let's connect <span>→</span></a>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle visual mode">◐</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Market entry · Category strategy · Launch · Commerce · Creative platform</p>
+        <h1>I solve marketing <span>problems at the root.</span></h1>
+        <p class="hero-lead">
+          From market structure to consumer decision, from value chain to growth engine, then into strategy, brand, campaign and commerce that deliver sustainable impact.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="button primary">View case studies <span>→</span></a>
+          <a href="#capabilities" class="button ghost">Explore capability system</a>
+        </div>
+        <div class="hero-microcopy">
+          <span>Strategy before tactics.</span>
+          <span>System before campaign.</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1" aria-label="Animated strategy system diagram">
+        <div class="orbital-system">
+          <div class="orb orb-main"></div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+          <div class="node node-insight"><i>⌕</i><b>Insight</b><small>Consumer & Market</small></div>
+          <div class="node node-strategy"><i>✦</i><b>Strategy</b><small>Choice & Direction</small></div>
+          <div class="node node-commerce"><i>▣</i><b>Commerce</b><small>Value to Value</small></div>
+          <div class="node node-execution"><i>↯</i><b>Execution</b><small>Ideas into Impact</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="selected-work" id="work">
+      <div class="section-heading section-shell reveal">
+        <div>
+          <p class="eyebrow">Selected case studies</p>
+          <h2>Where strategy meets impact.</h2>
+        </div>
+        <a href="#project-wall" class="text-link">View all projects <span>→</span></a>
+      </div>
+
+      <div class="case-grid section-shell" id="caseGrid" aria-label="Selected case study cards"></div>
+    </section>
+
+    <section class="featured-deep-dive section-shell reveal" id="deep-dive">
+      <div class="deep-copy">
+        <p class="eyebrow">Deep-dive case study</p>
+        <h2>La Biosthétique</h2>
+        <p>From e-commerce entry to value-chain entry logic.</p>
+        <p class="deep-note">The challenge was not to sell more online, but to define where the brand creates value, controls the experience and earns retained margin across the full consumer decision journey.</p>
+        <a href="#case-la" class="button primary small">View full case <span>→</span></a>
+      </div>
+      <div class="shift-panel" aria-label="Strategic shift diagram">
+        <p class="panel-title">Strategic shift</p>
+        <div class="journey-flow">
+          <div class="flow-old">
+            <span>Discover</span><span>Compare price</span><span>Buy online</span>
+            <small>Tactical touchpoints · price-led · low retention</small>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-new">
+            <span>Build trust</span><span>Personalize solution</span><span>Continue care</span>
+            <small>Value-chain entry · high retention · retained margin</small>
+          </div>
+        </div>
+      </div>
+      <div class="output-highlight">
+        <p class="panel-title">Strategic output highlights</p>
+        <ul>
+          <li>Value chain & profit pool analysis</li>
+          <li>Commercial decision interface map</li>
+          <li>GTM architecture</li>
+          <li>Retention & re-purchase system</li>
+          <li>Content & KOL ecosystem design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="capabilities section-shell" id="capabilities">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Strategic capability system</p>
+          <h2>What I do best.</h2>
+        </div>
+      </div>
+      <div class="capability-grid" id="capabilityGrid"></div>
+    </section>
+
+    <section class="case-library" id="case-studies" aria-label="Detailed case studies"></section>
+
+    <section class="project-wall section-shell" id="project-wall">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Project wall</p>
+          <h2>More cases across categories & industries.</h2>
+        </div>
+        <div class="filter-pills" aria-label="Project filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="fmcg">FMCG</button>
+          <button class="filter" data-filter="beauty">Beauty</button>
+          <button class="filter" data-filter="mother-baby">Mother & Baby</button>
+          <button class="filter" data-filter="commerce">Commerce</button>
+        </div>
+      </div>
+      <div class="wall-grid" id="projectWall"></div>
+    </section>
+
+    <section class="about section-shell reveal" id="about">
+      <div class="about-panel">
+        <p class="eyebrow">About this portfolio</p>
+        <h2>Strategy work, translated into launchable systems.</h2>
+        <p>
+          This portfolio frames selected projects as business problems, strategic choices and execution-guiding outputs. It avoids publishing raw internal documents, budget details or confidential planning data; the focus is the strategic logic behind each project.
+        </p>
+        <div class="about-metrics" aria-label="Portfolio metrics">
+          <div><strong data-count="8">0</strong><span>Years experience</span></div>
+          <div><strong data-count="20">0</strong><span>Strategy projects</span></div>
+          <div><strong data-count="10">0</strong><span>Categories</span></div>
+          <div><strong data-count="5">0</strong><span>Featured cases</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div>
+      <h2>Let's build what matters.</h2>
+      <p>Open for strategic projects, advisory and collaboration.</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:tridung.24062000@gmail.com">Email</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
